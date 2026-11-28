@@ -1,5 +1,5 @@
 ---
-name: "rusaith.me — Cloud & VPS Security Readiness Sprint"
+name: "rusaith.me - Cloud & VPS Security Readiness Sprint"
 description: "Cool mineral slate-paper editorial engineering authority for independent cloud and VPS security audits."
 colors:
   primary: "#16487a"

@@ -33,9 +33,9 @@ Provide a fixed-scope, fixed-price **7-Day Cloud & VPS Security Readiness Sprint
 
 - **Strictly Factual**: Zero fake client logos, zero invented testimonials, and zero unverified marketing metrics.
 - **Transparent 3-Tier Pricing**:
-  - **Starter — Linux VPS & Docker Audit** ($150 | 3 days): 1–2 Ubuntu/Debian VPS hosts (Docker-UFW iptables bypass, OpenSSH drop-in config drift, wildcard-exposed Postgres/MySQL/MongoDB/Redis sockets) + safe fix script & PDF report.
-  - **Standard — 7-Day Cloud & VPS Sprint** ($350 | 7 days): 1 cloud account (AWS/Azure/GCP) + up to 2 VPS hosts, Top 10 root-cause triage, Terraform/CLI fix pack & CIS/ISO/SOC 2/PDPA PDF.
-  - **Advanced — Multi-Cloud + Day-30 Retest** ($550 | 7 days): Multi-cloud + VPS sprint, full compliance crosswalk, mutelist setup, Terraform/CLI patches & Day-30 verification diff scan.
+  - **Starter - Linux VPS & Docker Audit** ($150 | 3 days): 1–2 Ubuntu/Debian VPS hosts (Docker-UFW iptables bypass, OpenSSH drop-in config drift, wildcard-exposed Postgres/MySQL/MongoDB/Redis sockets) + safe fix script & PDF report.
+  - **Standard - 7-Day Cloud & VPS Sprint** ($350 | 7 days): 1 cloud account (AWS/Azure/GCP) + up to 2 VPS hosts, Top 10 root-cause triage, Terraform/CLI fix pack & CIS/ISO/SOC 2/PDPA PDF.
+  - **Advanced - Multi-Cloud + Day-30 Retest** ($550 | 7 days): Multi-cloud + VPS sprint, full compliance crosswalk, mutelist setup, Terraform/CLI patches & Day-30 verification diff scan.
 - **CTAs & Endpoints**:
   - Primary CTA: Inspect Live Demo Report (`https://demo.rusaith.me`)
   - Secondary CTA: Email `audit@rusaith.me` (`mailto:audit@rusaith.me?subject=Cloud%20%26%20VPS%20Security%20Readiness%20Sprint`)
@@ -45,12 +45,12 @@ Provide a fixed-scope, fixed-price **7-Day Cloud & VPS Security Readiness Sprint
 
 ## Brand Commitments
 
-- **Consultant Identity**: Mohamed Rusaith — Independent Cloud & VPS Security Engineer.
+- **Consultant Identity**: Mohamed Rusaith - Independent Cloud & VPS Security Engineer.
 - **Verified Credentials**:
-  - BSc (Hons) Cyber Security & Digital Forensics — Kingston University (UK)
-  - Former Cyber Security Analyst Trainee — Aion Cybersecurity (Pvt) Ltd (AWS assessments, ISO 27001 gap analysis, SIEM/EDR, Nessus/Qualys)
+  - BSc (Hons) Cyber Security & Digital Forensics - Kingston University (UK)
+  - Former Cyber Security Analyst Trainee - Aion Cybersecurity (Pvt) Ltd (AWS assessments, ISO 27001 gap analysis, SIEM/EDR, Nessus/Qualys)
   - Fortinet Certified Associate in Cybersecurity (ID: `8786502023MR`, verify at `https://training.fortinet.com/admin/tool/certificate/index.php`)
-  - ISO/IEC 27001:2022 Information Security Associate™ — SkillFront (ID: `17513041591287`)
+  - ISO/IEC 27001:2022 Information Security Associate™ - SkillFront (ID: `17513041591287`)
 - **Pinned Aesthetic Direction**: Crisp editorial/engineering authority on a light/warm neutral paper-and-slate technical palette with high-contrast ink typography, generous whitespace, asymmetric editorial layout, subtle tabular specs, and clear visual hierarchy. Explicitly bans dark neon/cyan hacker clichés, purple/violet gradients, gradient text, side-tab accent borders, nested cards, centered-everything layouts, bounce/elastic motion, and pure `#000000`/`#ffffff` extremes.
 
 ## Evidence on Hand

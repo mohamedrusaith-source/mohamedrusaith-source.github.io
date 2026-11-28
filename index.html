@@ -247,10 +247,11 @@ prowler aws \
   --output-formats json-ocsf \
   -o ./audit-out
 
-<span class="tok-comment"># Ubuntu / Debian Docker VPS inspection (read-only sockets, iptables, OpenSSH)</span>
+<span class="tok-comment"># Ubuntu / Debian VPS (read-only sockets, UFW, OpenSSH)</span>
 sudo ss -tlnp | grep -E "0\.0\.0\.0|\*|::"
 sudo iptables -S DOCKER-USER
-sudo sshd -T | grep -E "permitrootlogin|passwordauth|pubkeyauth"</code></pre>
+sudo sshd -T | \
+  grep -E "permitrootlogin|passwordauth|pubkeyauth"</code></pre>
             </div>
 
             <div class="workflow-panel" role="tabpanel" id="panel-step-2" aria-labelledby="tab-step-2" hidden>
@@ -387,7 +388,7 @@ Frameworks mapped  : CIS v3.0 | ISO 27001:2022 | SOC 2 | LK PDPA s.24</code></pr
               <li>Parameterized <code>DRY_RUN=true</code> fix script &amp; PDF report</li>
             </ul>
             <div class="tier-action">
-              <a class="btn btn-secondary btn-block" href="mailto:audit@rusaith.me?subject=Starter%20%E2%80%94%20Linux%20VPS%20%26%20Docker%20Audit%20(%24150)">
+              <a class="btn btn-secondary btn-block" href="mailto:audit@rusaith.me?subject=Starter%20Audit%20(%24150)%20-%20Linux%20VPS%20%26%20Docker">
                 Request Starter Audit
               </a>
             </div>
@@ -416,7 +417,7 @@ Frameworks mapped  : CIS v3.0 | ISO 27001:2022 | SOC 2 | LK PDPA s.24</code></pr
               <li>White-labeled CIS, ISO 27001:2022, SOC 2 &amp; LK PDPA PDF</li>
             </ul>
             <div class="tier-action">
-              <a class="btn btn-primary btn-block" href="mailto:audit@rusaith.me?subject=Standard%20%E2%80%94%207-Day%20Cloud%20%26%20VPS%20Sprint%20(%24350)">
+              <a class="btn btn-primary btn-block" href="mailto:audit@rusaith.me?subject=Standard%207-Day%20Sprint%20(%24350)%20-%20Cloud%20%26%20VPS">
                 Book 7-Day Sprint
               </a>
             </div>
@@ -442,7 +443,7 @@ Frameworks mapped  : CIS v3.0 | ISO 27001:2022 | SOC 2 | LK PDPA s.24</code></pr
               <li>Day-30 baseline-vs-retest verification diff scan</li>
             </ul>
             <div class="tier-action">
-              <a class="btn btn-secondary btn-block" href="mailto:audit@rusaith.me?subject=Advanced%20%E2%80%94%20Multi-Cloud%20%2B%20Day-30%20Retest%20(%24550)">
+              <a class="btn btn-secondary btn-block" href="mailto:audit@rusaith.me?subject=Advanced%20Sprint%20(%24550)%20-%20Multi-Cloud%20%2B%20Day-30%20Retest">
                 Request Advanced Sprint
               </a>
             </div>
